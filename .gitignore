@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+data/
+**/.tts/
+**/__pycache__/
+.pytest_cache/
+*.audio.wav
+*.audio.f32
+*.f32
+.check_*.wav
+.DS_Store

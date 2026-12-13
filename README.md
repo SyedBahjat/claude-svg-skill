@@ -63,7 +63,7 @@ codec and no external assets. `render.mjs` exports the same file to **MP4**.
 ## 🚀 Quick start
 
 ```sh
-git clone https://github.com/SyedBahjat/claude-svg && cd claude-svg
+git clone https://github.com/SyedBahjat/claude-svg-skill && cd claude-svg-skill
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 npm install                 # playwright-core, used only for MP4 export
 brew install openai-whisper  # voice verification
@@ -82,7 +82,7 @@ node render.mjs episodes/ep02/episode.svg episodes/ep02/episode.mp4
 ### Use it as a Claude Code skill
 
 ```sh
-git clone https://github.com/SyedBahjat/claude-svg ~/.claude/skills/claude-svg
+git clone https://github.com/SyedBahjat/claude-svg-skill ~/.claude/skills/claude-svg
 ```
 
 Then ask Claude: *"Make a 2-minute animated SVG episode about a robot who loses its umbrella."*
